@@ -41,9 +41,9 @@ export const Harvesting: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-8 py-10 space-y-10">
       <header className="flex flex-col gap-2">
-        <h1 className="text-3xl font-extrabold text-slate-900 tracking-tight">Tax Loss Harvesting</h1>
+        <h1 className="text-3xl font-extrabold text-slate-900 tracking-tight">Portfolio & Tax Loss Harvesting</h1>
         <p className="text-slate-500 max-w-2xl">
-          Offset your capital gains by selling assets at a loss. Select holdings below to simulate your potential tax savings dynamically.
+          View your current holdings and offset your capital gains by selling assets at a loss. Select holdings below to simulate your potential tax savings dynamically.
         </p>
       </header>
 
